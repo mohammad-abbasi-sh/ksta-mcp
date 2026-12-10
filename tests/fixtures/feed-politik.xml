@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:media="http://search.yahoo.com/mrss/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+	<channel>
+		<category domain="https://www.dumont.de/feedtype">standard</category>
+		<title>Politik</title>
+		<link>https://www.ksta.de/politik</link>
+		<description/>
+		<image>
+			<url>https://www.ksta.de/abo/www/meta/ksta/icons/favicons/apple-touch-icon.png</url>
+			<title>Politik</title>
+			<link>https://www.ksta.de/politik</link>
+		</image>
+		<ttl>5</ttl>
+		<item>
+			<category domain="https://www.dumont.de/content-restriction">free</category>
+			<title>Erster AfD-Ministerpräsident: Jeder Dritte hält Siegsmund Wahl für gut</title>
+			<link>https://www.ksta.de/politik/sachsen-anhalt-umfrage-zur-wahl-von-ulrich-siegmund-1436987</link>
+			<description>YouGov-Umfrage zu Ulrich Siegmund: Ein Drittel findet seine Wahl zum Ministerpräsidenten gut.</description>
+			<pubDate>Thu, 10 Dec 2026 10:28:51 +0100</pubDate>
+			<dcterms:modified>2026-12-10T10:28:51.581+01:00</dcterms:modified>
+			<guid isPermaLink="true">https://www.ksta.de/1436987</guid>
+			<enclosure url="https://image.ds.dumont.de/2026/12/10/db2103d5-0a90-460b-a2dd-14b15ffba55b.jpg?w=2048&amp;auto=format&amp;q=75&amp;format=auto&amp;s=846d20a818d449f3d39773046f2de777" length="0" type="image/jpeg"/>
+			<media:content url="https://image.ds.dumont.de/2026/12/10/db2103d5-0a90-460b-a2dd-14b15ffba55b.jpg?w=2048&amp;auto=format&amp;q=75&amp;format=auto&amp;s=846d20a818d449f3d39773046f2de777" type="image/jpeg" medium="image" isDefault="true">
+				<media:title type="plain">Rund ein Drittel der Befragten begrüßt die Wahl von Ulrich Siegmund.</media:title>
+				<media:description type="plain">Rund ein Drittel der Befragten begrüßt die Wahl von Ulrich Siegmund.</media:description>
+				<media:credit>Markus Schreiber/Pool AP/dpa</media:credit>
+			</media:content>
+		</item>
+<item>
+			<category domain="https://www.dumont.de/content-restriction">paid</category>
+			<title>Siegmund zum Ministerpräsidenten gewählt: Was der AfD-Triumph in Sachsen-Anhalt für den Wahlkampf in NRW bedeutet</title>
+			<link>https://www.ksta.de/politik/afd-in-nrw-folgen-von-siegmunds-wahl-in-sachsen-anhalt-1436275</link>
+			<description>Nach der Wahl von Ulrich Siegmund in Sachsen-Anhalt hofft die NRW-AfD auf Rückenwind für die Landtagswahl, doch eine Regierungsbeteiligung bleibt fern.</description>
+			<pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
+			<dcterms:modified>2026-12-10T09:00:00+01:00</dcterms:modified>
+			<dc:creator>Lena Heising</dc:creator>
+			<guid isPermaLink="true">https://www.ksta.de/1436275</guid>
+			<enclosure url="https://image.ds.dumont.de/2026/12/09/bfd7176c-6b8b-4c8a-bf17-55c204bdac96.jpg?w=4000&amp;auto=format&amp;q=75&amp;format=auto&amp;s=1dcfed860c5d33ee3835247a8b33c3c3" length="0" type="image/jpeg"/>
+			<media:content url="https://image.ds.dumont.de/2026/12/09/bfd7176c-6b8b-4c8a-bf17-55c204bdac96.jpg?w=4000&amp;auto=format&amp;q=75&amp;format=auto&amp;s=1dcfed860c5d33ee3835247a8b33c3c3" type="image/jpeg" medium="image" isDefault="true">
+				<media:title type="plain">Ulrich Siegmund in Leverkusen</media:title>
+				<media:description type="plain">Ulrich Siegmund, seit Dienstag Ministerpräsident von Sachsen-Anhalt, bei einem Auftritt in Leverkusen im Oktober.</media:description>
+				<media:credit>Rouven Otto</media:credit>
+			</media:content>
+		</item>
+<item>
+			<category domain="https://www.dumont.de/content-restriction">free</category>
+			<title>„Weniger Mitsprache“: Kölner Rat soll sich 2027 nur sechsmal treffen – Kritik aus einigen Fraktionen</title>
+			<link>https://www.ksta.de/politik/weniger-mitsprache-koelner-rat-soll-sich-2027-nur-sechsmal-treffen-kritik-aus-einigen-fraktionen-1434283</link>
+			<description>Politikwissenschaftler kritisieren die geringe Zahl an Ratssitzungen, da wichtige Diskussionen unter Zeitdruck geraten könnten.</description>
+			<pubDate>Thu, 10 Dec 2026 08:47:39 +0100</pubDate>
+			<dcterms:modified>2026-12-10T08:47:39.974+01:00</dcterms:modified>
+			<dc:creator>Matthias Hendorf</dc:creator>
+			<dc:creator>Julia  Hahn-Klose</dc:creator>
+			<guid isPermaLink="true">https://www.ksta.de/1434283</guid>
+			<enclosure url="https://image.ds.dumont.de/2026/03/17/0fcb49d4-cb0b-421c-8f4c-0c5a4ba39e38.jpeg?w=3600&amp;auto=format&amp;q=75&amp;format=auto&amp;s=8b5f441e8901ab39e08f66c35141b2e0" length="0" type="image/jpeg"/>
+			<media:content url="https://image.ds.dumont.de/2026/03/17/0fcb49d4-cb0b-421c-8f4c-0c5a4ba39e38.jpeg?w=3600&amp;auto=format&amp;q=75&amp;format=auto&amp;s=8b5f441e8901ab39e08f66c35141b2e0" type="image/jpeg" medium="image" isDefault="true">
+				<media:title type="plain">Blick in den Kölner Ratssaal.</media:title>
+				<media:description type="plain">Blick in den Kölner Ratssaal.</media:description>
+				<media:credit>Uwe Weiser</media:credit>
+			</media:content>
+		</item>
+<item>
+			<category domain="https://www.dumont.de/content-restriction">free</category>
+			<title>AfD-Ministerpräsident: Richterbund ruft zum Schutz der Justiz auf</title>
+			<link>https://www.ksta.de/politik/sachsen-anhalt-richterbund-warnt-vor-justiz-missbrauch-1436857</link>
+			<description>Der Deutsche Richterbund fordert die Bundesregierung auf, die Justiz vor einer möglichen parteipolitischen Einflussnahme durch Extremisten zu schützen.</description>
+			<pubDate>Thu, 10 Dec 2026 07:51:22 +0100</pubDate>
+			<dcterms:modified>2026-12-10T07:51:22.653+01:00</dcterms:modified>
+			<dc:creator>Jochen Gaugele</dc:creator>
+			<guid isPermaLink="true">https://www.ksta.de/1436857</guid>
+			<enclosure url="https://image.ds.dumont.de/2026/12/10/75adc29b-74c4-4f5d-a4e7-7d83cb2ad76b.jpg?w=3840&amp;auto=format&amp;q=75&amp;format=auto&amp;s=d84da441ac605c3a1b4e43fc16e986fa" length="0" type="image/jpeg"/>
+			<media:content url="https://image.ds.dumont.de/2026/12/10/75adc29b-74c4-4f5d-a4e7-7d83cb2ad76b.jpg?w=3840&amp;auto=format&amp;q=75&amp;format=auto&amp;s=d84da441ac605c3a1b4e43fc16e986fa" type="image/jpeg" medium="image" isDefault="true">
+				<media:title type="plain">Will AfD-Ministerpräsident Ulrich Siegmund Richterposten parteipolitisch besetzen?</media:title>
+				<media:description type="plain">Will AfD-Ministerpräsident Ulrich Siegmund Richterposten parteipolitisch besetzen?</media:description>
+				<media:credit>Hendrik Schmidt/dpa Pool/dpa</media:credit>
+			</media:content>
+		</item>
+<item>
+			<category domain="https://www.dumont.de/content-restriction">free</category>
+			<title>Coesfelder Liste: NRW hat die landesweite Überprüfung noch nicht begonnen</title>
+			<link>https://www.ksta.de/politik/nrw-politik/coesfelder-liste-nrw-pruefung-ausreisepflichtiger-verzoegert-1436561</link>
+			<description>Die landesweite Überprüfung von Ausreisepflichtigen in NRW lässt auf sich warten. Die FDP kritisiert Ministerin Schäffer für das langsame Vorgehen</description>
+			<pubDate>Thu, 10 Dec 2026 07:00:00 +0100</pubDate>
+			<dcterms:modified>2026-12-10T07:00:00+01:00</dcterms:modified>
+			<dc:creator>Detlef  Schmalenberg</dc:creator>
+			<guid isPermaLink="true">https://www.ksta.de/1436561</guid>
+			<enclosure url="https://image.ds.dumont.de/2026/11/23/8d40fcc4-71bb-4c5d-873b-526bfba47095.jpg?w=4000&amp;auto=format&amp;q=75&amp;format=auto&amp;s=945dc3c67303818d71ec54cd23ed5131" length="0" type="image/jpeg"/>
+			<media:content url="https://image.ds.dumont.de/2026/11/23/8d40fcc4-71bb-4c5d-873b-526bfba47095.jpg?w=4000&amp;auto=format&amp;q=75&amp;format=auto&amp;s=945dc3c67303818d71ec54cd23ed5131" type="image/jpeg" medium="image" isDefault="true">
+				<media:title type="plain">NRW-Fluchtministerin Verena Schäffer (Bündnis 90/Die Grünen) steht in der Kritik.</media:title>
+				<media:description type="plain">NRW-Fluchtministerin Verena Schäffer (Bündnis 90/Die Grünen) steht in der Kritik.</media:description>
+				<media:credit>Rolf Vennenbernd/dpa</media:credit>
+			</media:content>
+		</item>
+</channel>
+</rss>
