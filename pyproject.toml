@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ksta-mcp"
+version = "0.1.0"
+description = "Unofficial read-only MCP server for ksta.de (Kölner Stadt-Anzeiger) — the daily newspaper with the largest circulation in the Cologne–Bonn Metropolitan Region: latest news, news by section, search, news by author, sections directory and full article text via the official RSS feeds"
+readme = "README.md"
+license = { text = "PolyForm-Noncommercial-1.0.0" }
+requires-python = ">=3.10"
+dependencies = [
+    "mcp<2",
+    "httpx>=0.27",
+]
+authors = [{ name = "Mohammad Abbasi" }]
+
+[project.scripts]
+ksta-mcp = "ksta_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ksta_mcp"]
+
+[tool.pytest.ini_options]
+markers = ["live: tests that hit the real www.ksta.de feeds"]
