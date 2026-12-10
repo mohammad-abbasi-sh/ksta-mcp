@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:media="http://search.yahoo.com/mrss/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+	<channel>
+		<category domain="https://www.dumont.de/feedtype">standard</category>
+		<title>Kölner Stadt-Anzeiger</title>
+		<link>https://www.ksta.de/</link>
+		<description>ksta.de - Aktuelle Nachrichten und Informationen aus Köln, der Region und dem Rheinland sowie aus Politik, Wirtschaft, Sport, Kultur, Unterhaltung und Ratgeber.</description>
+		<image>
+			<url>https://www.ksta.de/abo/www/meta/ksta/icons/favicons/apple-touch-icon.png</url>
+			<title>Kölner Stadt-Anzeiger</title>
+			<link>https://www.ksta.de/</link>
+		</image>
+		<ttl>5</ttl>
+		<item>
+			<category domain="https://www.dumont.de/content-restriction">free</category>
+			<title>E-Bike jetzt zinsfrei finanzieren: Rebike 0%-Finanzierung nur im Dezember: Refurbished E-Bikes bis 67% günstiger im Sale</title>
+			<link>https://www.ksta.de/shoppingwelt/0-prozent-finanzierung-bei-rebike-e-bike-fahrrad-sale-ohne-zinsen-zinsfrei-15-1276298</link>
+			<description>Rebike Sale mit zinsloser Finanzierung: Sichern Sie sich Ihr Premium-E-Bike und zahlen Sie über Alma in bis zu 12 Monatsraten ab. Hochwertige refurbished Modelle, sofort verfügbar. Nur für kurze Zeit.</description>
+			<pubDate>Thu, 10 Dec 2026 10:28:54 +0100</pubDate>
+			<dcterms:modified>2026-12-10T10:28:54.103+01:00</dcterms:modified>
+			<dc:creator>Carolin Vogel</dc:creator>
+			<guid isPermaLink="true">https://www.ksta.de/1276298</guid>
+			<enclosure url="https://image.ds.dumont.de/2026/12/02/0ff65b4a-de9b-49e6-84ef-bd934f9cd80f.jpg?w=1200&amp;auto=format&amp;q=75&amp;format=auto&amp;s=3e6a58b96d1222f8a9c66050e92d5b5c" length="0" type="image/jpeg"/>
+			<media:content url="https://image.ds.dumont.de/2026/12/02/0ff65b4a-de9b-49e6-84ef-bd934f9cd80f.jpg?w=1200&amp;auto=format&amp;q=75&amp;format=auto&amp;s=3e6a58b96d1222f8a9c66050e92d5b5c" type="image/jpeg" medium="image" isDefault="true">
+				<media:title type="plain">Mehrere Marken-E-Bikes bei Rebike vor einer Straße in einer Stadt an einem Fluss im Winter.</media:title>
+				<media:description type="plain">Bei Rebike können Sie Ihr gebrauchtes und geprüftes E-Bike mit Rabatt jetzt auch noch zinsfrei finanzieren. Gilt bis zum 31. Dezember 2026</media:description>
+				<media:credit>Produktbilder via Rebike.de / Hintergrund: KI-generiert / KStA.de</media:credit>
+			</media:content>
+		</item>
+<item>
+			<category domain="https://www.dumont.de/content-restriction">free</category>
+			<title>Erster AfD-Ministerpräsident: Jeder Dritte hält Siegsmund Wahl für gut</title>
+			<link>https://www.ksta.de/politik/sachsen-anhalt-umfrage-zur-wahl-von-ulrich-siegmund-1436987</link>
+			<description>YouGov-Umfrage zu Ulrich Siegmund: Ein Drittel findet seine Wahl zum Ministerpräsidenten gut.</description>
+			<pubDate>Thu, 10 Dec 2026 10:28:51 +0100</pubDate>
+			<dcterms:modified>2026-12-10T10:28:51.581+01:00</dcterms:modified>
+			<guid isPermaLink="true">https://www.ksta.de/1436987</guid>
+			<enclosure url="https://image.ds.dumont.de/2026/12/10/db2103d5-0a90-460b-a2dd-14b15ffba55b.jpg?w=2048&amp;auto=format&amp;q=75&amp;format=auto&amp;s=846d20a818d449f3d39773046f2de777" length="0" type="image/jpeg"/>
+			<media:content url="https://image.ds.dumont.de/2026/12/10/db2103d5-0a90-460b-a2dd-14b15ffba55b.jpg?w=2048&amp;auto=format&amp;q=75&amp;format=auto&amp;s=846d20a818d449f3d39773046f2de777" type="image/jpeg" medium="image" isDefault="true">
+				<media:title type="plain">Rund ein Drittel der Befragten begrüßt die Wahl von Ulrich Siegmund.</media:title>
+				<media:description type="plain">Rund ein Drittel der Befragten begrüßt die Wahl von Ulrich Siegmund.</media:description>
+				<media:credit>Markus Schreiber/Pool AP/dpa</media:credit>
+			</media:content>
+		</item>
+<item>
+			<category domain="https://www.dumont.de/content-restriction">free</category>
+			<title>Erstmals seit Aufzeichnungsbeginn: Mehr als zwei Grad wärmer – November bricht alle Rekorde</title>
+			<link>https://www.ksta.de/panorama/rekordmonat-november-erwaermung-ueber-zwei-grad-marke-1436985</link>
+			<description>Copernicus meldet Rekord-November weltweit, Deutschland war kühl. Klimadaten zur Erderwärmung und Meerestemperatur.</description>
+			<pubDate>Thu, 10 Dec 2026 10:26:54 +0100</pubDate>
+			<dcterms:modified>2026-12-10T10:26:54.64+01:00</dcterms:modified>
+			<guid isPermaLink="true">https://www.ksta.de/1436985</guid>
+			<enclosure url="https://image.ds.dumont.de/2026/12/10/b44d3575-1f9a-4e3d-8459-a53e46446e71.jpg?w=2048&amp;auto=format&amp;q=75&amp;format=auto&amp;s=65b18d82bbd6192f5e3a694dec67015b" length="0" type="image/jpeg"/>
+			<media:content url="https://image.ds.dumont.de/2026/12/10/b44d3575-1f9a-4e3d-8459-a53e46446e71.jpg?w=2048&amp;auto=format&amp;q=75&amp;format=auto&amp;s=65b18d82bbd6192f5e3a694dec67015b" type="image/jpeg" medium="image" isDefault="true">
+				<media:title type="plain">In Deutschland war der November besonders kühl - weltweit gesehen aber der wärmste jemals. (Archivbild)</media:title>
+				<media:description type="plain">In Deutschland war der November besonders kühl - weltweit gesehen aber der wärmste jemals. (Archivbild)</media:description>
+				<media:credit>Matthias Bein/dpa</media:credit>
+			</media:content>
+		</item>
+<item>
+			<category domain="https://www.dumont.de/content-restriction">free</category>
+			<title>Streit um Verträge: Neptunbad kündigt Mitgliedschaften – langjährige Besucher sind fassungslos</title>
+			<link>https://www.ksta.de/koeln/ehrenfeld/ehrenfeld/koeln-neptunbad-kuendigt-langjaehrigen-mitgliedern-1435427</link>
+			<description>Das Neptunbad in Ehrenfeld hat zahlreichen Mitgliedern gekündigt. Betroffene vermuten eine Umstrukturierung und prüfen nun rechtliche Schritte.</description>
+			<pubDate>Thu, 10 Dec 2026 10:22:00 +0100</pubDate>
+			<dcterms:modified>2026-12-10T10:22:00.802+01:00</dcterms:modified>
+			<dc:creator>Hans-Willi  Hermans</dc:creator>
+			<guid isPermaLink="true">https://www.ksta.de/1435427</guid>
+			<enclosure url="https://image.ds.dumont.de/2026/12/08/4b129f09-5af9-4270-8962-240a45d4320e.jpg?w=4000&amp;auto=format&amp;q=75&amp;format=auto&amp;s=fc1cafd33bbdce5ab302704359cdbff1" length="0" type="image/jpeg"/>
+			<media:content url="https://image.ds.dumont.de/2026/12/08/4b129f09-5af9-4270-8962-240a45d4320e.jpg?w=4000&amp;auto=format&amp;q=75&amp;format=auto&amp;s=fc1cafd33bbdce5ab302704359cdbff1" type="image/jpeg" medium="image" isDefault="true">
+				<media:title type="plain">Vor dem Neptunbad haben sich langjährige Mitglieder versammelt, denen plötzlich gekündigt wurde.</media:title>
+				<media:description type="plain">Vor dem Neptunbad haben sich langjährige Mitglieder versammelt, denen plötzlich gekündigt wurde.</media:description>
+				<media:credit>Hans-Willi Hermans</media:credit>
+			</media:content>
+		</item>
+<item>
+			<category domain="https://www.dumont.de/content-restriction">paid</category>
+			<title>Zintemaat feiert Jubiläum: Bürgermeister gewinnt Nikolaus-Wette beim Zintemaat</title>
+			<link>https://www.ksta.de/meckenheim/meckenheim-buergermeister-gewinnt-wette-beim-zintemaat-1436957</link>
+			<description>Zum 15. Mal organisiert der Meckenheimer Verbund den Markt: Bürgermeister Sven Schnieber gewinnt eine Wette um 15 Nikoläuse, das Orga-Team singt.</description>
+			<pubDate>Thu, 10 Dec 2026 09:48:24 +0100</pubDate>
+			<dcterms:modified>2026-12-10T09:48:24.584+01:00</dcterms:modified>
+			<dc:creator>Frank  Engel-Strebel</dc:creator>
+			<guid isPermaLink="true">https://www.ksta.de/1436957</guid>
+			<enclosure url="https://image.ds.dumont.de/2026/12/10/1290cf4f-7f86-4c23-8f0b-b30aa6d24a68.jpg?w=3840&amp;auto=format&amp;q=75&amp;format=auto&amp;s=88dd5d2418150665c06300461e2a0dec" length="0" type="image/jpeg"/>
+			<media:content url="https://image.ds.dumont.de/2026/12/10/1290cf4f-7f86-4c23-8f0b-b30aa6d24a68.jpg?w=3840&amp;auto=format&amp;q=75&amp;format=auto&amp;s=88dd5d2418150665c06300461e2a0dec" type="image/jpeg" medium="image" isDefault="true">
+				<media:title type="plain">Am Ende waren es nur vier Nikoläuse.</media:title>
+				<media:description type="plain">Am Ende waren es nur vier Nikoläuse.</media:description>
+				<media:credit>Engel-Strebel</media:credit>
+			</media:content>
+		</item>
+</channel>
+</rss>
